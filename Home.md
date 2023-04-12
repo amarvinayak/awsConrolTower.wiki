@@ -13,6 +13,8 @@ Its the multi-account environment part of control tower and most people will be 
 its AWS Organisation with super powers.
 It provides with other AWS services the single sign-on, Id Federation, and one can use single log in across all of the aws accounts, this can be shared with existing corporate Identity store. This is provided using the IAM Identity centre which is the service formally known as AWS SSO.
 It also provides Centralised logging, auditing using the combination of cloud watch, cloud trial, aws config and SNS Everything else in the control tower product surrounds the landing zone. 
+
+
 Control tower also provides guard rail on rules and standards around landing zone
 Account factory the feature to standardise account creation
 Dashboard are the single page oversight of the entire environment.
